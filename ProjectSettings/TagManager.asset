@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Logic handler
+  - Box
+  - Sphere
+  - Camera Lock
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Foreground
+  - Water
+  - UI
+  - First Floor Background
+  - First Floor Foreground
+  - First Floor Foreground S
+  - Second Floor Background
+  - Second Floor Foreground
+  - Second Floor Foreground S
+  - Third Floor Background
+  - Third Floor Foreground
+  - Third Floor Foreground S
+  - 
+  - 
+  - 
+  - 
+  - 
+  - Layer 1
+  - Layer 2
+  - Layer 3
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: First Floor Background
+    uniqueID: 3897344585
+    locked: 0
+  - name: First Floor Walls
+    uniqueID: 3225308345
+    locked: 0
+  - name: First Floor Foreground
+    uniqueID: 2952473613
+    locked: 0
+  - name: Layer 1
+    uniqueID: 2425651459
+    locked: 0
+  - name: Layer 2
+    uniqueID: 4250941897
+    locked: 0
+  - name: Layer 3
+    uniqueID: 4189426099
+    locked: 0
+  - name: Tree
+    uniqueID: 2492166123
+    locked: 0
+  - name: Second Floor Background
+    uniqueID: 3317755775
+    locked: 0
+  - name: Second Floor Walls
+    uniqueID: 2307653191
+    locked: 0
+  - name: Second Floor Foreground
+    uniqueID: 3592943657
+    locked: 0
+  - name: Third Floor Background
+    uniqueID: 30249879
+    locked: 0
+  - name: Third Floor Walls
+    uniqueID: 3747956803
+    locked: 0
+  - name: Third Floor Foreground
+    uniqueID: 1900314803
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  - Characters
+  - Background
+  - Light Layer 3
+  - Light Layer 4
+  - Light Layer 5
+  - Light Layer 6
+  - Light Layer 7
+  m_MigratedRenderPipelines: []

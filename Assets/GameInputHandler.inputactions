@@ -1,0 +1,119 @@
+{
+    "version": 1,
+    "name": "GameInputHandler",
+    "maps": [
+        {
+            "name": "sphere",
+            "id": "0f399cc5-9673-41e2-ae19-35d756c5bd49",
+            "actions": [
+                {
+                    "name": "pickup",
+                    "type": "Button",
+                    "id": "2db6c88e-9937-4779-b455-98e90d7a7b03",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "0948e8f7-f00f-4e50-a956-91ef01cf0712",
+                    "path": "<Keyboard>/p",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "pickup",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "box",
+            "id": "9d3ebcef-3ac4-4d04-bc81-89807b571946",
+            "actions": [
+                {
+                    "name": "drag",
+                    "type": "Button",
+                    "id": "57de6fd3-4f91-4b1c-ab73-ff305b059612",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "98778391-bdfc-4f61-9a4f-f334a560f80e",
+                    "path": "<Keyboard>/o",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "drag",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "endPoint",
+            "id": "55a9ecf1-ed1c-47d2-bd05-13ac9c94cf4c",
+            "actions": [
+                {
+                    "name": "next",
+                    "type": "Button",
+                    "id": "df5e1c13-1a5f-492a-a35c-9bc8b999e2ef",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "a731d3a7-6307-4210-bc17-3c49112dd852",
+                    "path": "<Keyboard>/n",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "next",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "pause",
+            "id": "51c957aa-a9b0-4c83-ac3d-0e8ff7d41bfe",
+            "actions": [
+                {
+                    "name": "pause",
+                    "type": "Button",
+                    "id": "eb0bec43-7e22-4d44-8ac0-2dadfc5d8dfa",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "84aae285-1b97-4aca-a409-9981ab7488b2",
+                    "path": "<Keyboard>/escape",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "pause",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
